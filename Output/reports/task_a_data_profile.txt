@@ -1,0 +1,24 @@
+TASK A — DATA PROFILE
+Rows: 5000
+Columns: 12
+Shape: (5000, 12)
+Dimensions (ndim): 2
+Data type: float64
+Total elements: 60000
+Bytes per element: 8
+Array memory (nbytes): 480000
+Column profile:
+transaction_id: missing=0, finite=5000, min=100001.0, max=105000.0
+day_index: missing=0, finite=5000, min=1.0, max=30.0
+outlet_id: missing=0, finite=5000, min=0.0, max=9.0
+product_code: missing=0, finite=5000, min=1.0, max=8.0
+category_code: missing=0, finite=5000, min=1.0, max=4.0
+quantity: missing=0, finite=5000, min=-3.0, max=8.0
+unit_price: missing=4, finite=4996, min=-79.48, max=224.77
+unit_cost: missing=4, finite=4996, min=-24.32, max=112.74
+discount_rate: missing=0, finite=5000, min=0.0, max=1.19
+stock_before_units: missing=0, finite=5000, min=0.0, max=120.0
+payment_code: missing=0, finite=5000, min=1.0, max=4.0
+customer_rating: missing=20, finite=4980, min=0.0, max=7.0
+Array creation demonstration shapes: np.array=(3,), np.asarray=(3,), np.arange=(3,), np.zeros=(3,), np.ones=(3,), np.full=(3,), np.linspace=(3,), np.eye=(3, 3)
+Integer conversion must occur only after finite and integer-valued checks.

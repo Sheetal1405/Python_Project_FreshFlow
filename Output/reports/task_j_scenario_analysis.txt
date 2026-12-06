@@ -1,0 +1,6 @@
+TASK J — SCENARIO ANALYSIS
+Scenario rates of 5% and 10% are illustrative assumptions; the PDF does not prescribe rates.
+The same cleaned records are used in both scenarios.
+Quantity and unit cost are held constant; this is a simplifying assumption and does not estimate demand response.
+These are scenarios, not forecasts.
+A zero baseline makes percentage change undefined.

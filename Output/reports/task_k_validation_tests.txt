@@ -1,0 +1,7 @@
+TASK K — VALIDATION TESTS
+Hand-calculated sample rows checked: 5
+Metric calculations checked with np.testing.assert_allclose().
+Zero denominator test: PASS (safe_divide returns NaN).
+NaN test: PASS (nanmean ignores NaN in this explicitly missing-aware test).
+PASS — invalid shape correctly raises AssertionError
+The source dataset is not modified.

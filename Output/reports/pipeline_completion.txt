@@ -1,0 +1,6 @@
+End-to-end pipeline completed.
+Official input rows: 5000
+Input columns: 12
+Metric-valid rows: 4976
+np.loadtxt clean-example shape: (2, 2)
+Primary assignment CSV was loaded with np.genfromtxt; raw data was preserved.

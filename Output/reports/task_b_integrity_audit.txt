@@ -1,0 +1,20 @@
+TASK B — INTEGRITY AUDIT
+Total rows: 5000
+invalid_or_missing_transaction_id: 0
+duplicate_transaction_id_rows: 10
+unknown_outlet_code: 2
+unknown_product_code: 0
+unknown_category_code: 0
+unknown_payment_code: 0
+category_mismatch: 4
+invalid_quantity: 4
+invalid_price: 6
+invalid_cost: 6
+impossible_discount: 2
+invalid_rating: 3
+missing_rating: 20
+invalid_day: 0
+negative_stock: 0
+zero_stock_with_sale: 5
+Distinct duplicated transaction IDs: 5
+Duplicate IDs are flagged for investigation; no blind deduplication is performed.
