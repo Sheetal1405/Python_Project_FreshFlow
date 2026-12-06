@@ -21,11 +21,12 @@ analysis, validation and executive recommendations.
 
 ### Project Structure
 
+```text
 FreshFlow/
 │
 ├── main.py
 ├── requirements.txt
-├── README.md
+├── Readme.md
 │
 ├── datasets/
 │   └── freshflow_sales.csv
@@ -46,9 +47,10 @@ FreshFlow/
 │   ├── task_k_validation_tests.py
 │   └── task_l_executive_recommendation.py
 │
-└── output/
+└── Output/
     ├── csv/
     └── reports/
+```
 
 ### Installation
 
