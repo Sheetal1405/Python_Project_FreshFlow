@@ -1,0 +1,7 @@
+TASK H — DISCOUNT INVESTIGATION
+Discount bands are formed from the valid-record discount-rate quartiles (data-derived grouping).
+Quartile cut points: Q1=0.05, median=0.1, Q3=0.15
+Band 1: at or below Q1; Band 2: above Q1 through median; Band 3: above median through Q3; Band 4: above Q3.
+Compare counts, quantity, net revenue and gross margin in task_h_discount_bands.csv.
+Interpretation is descriptive. Selection bias and confounding may affect observed differences.
+The comparison does not establish that discounts caused quantity or margin changes.

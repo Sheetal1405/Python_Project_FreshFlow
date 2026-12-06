@@ -1,0 +1,57 @@
+TASK E — PRODUCT AND OUTLET COMPARISON
+Each group uses the same cleaned metric-valid records.
+outlet_revenue ranking (code, transaction_count, total):
+[1.0, 1863.0, 793362.7694]
+[2.0, 1710.0, 766216.7897999999]
+[3.0, 1403.0, 598163.3053]
+outlet_gross_profit ranking (code, transaction_count, total):
+[1.0, 1863.0, 404132.8794]
+[2.0, 1710.0, 389022.05979999993]
+[3.0, 1403.0, 303275.58530000004]
+outlet_units ranking (code, transaction_count, total):
+[1.0, 1863.0, 8295.0]
+[2.0, 1710.0, 7741.0]
+[3.0, 1403.0, 6398.0]
+product_revenue ranking (code, transaction_count, total):
+[6.0, 513.0, 379689.1509]
+[2.0, 768.0, 379021.2511]
+[5.0, 591.0, 357678.206]
+[1.0, 850.0, 306900.2248]
+[3.0, 584.0, 268288.17449999996]
+[4.0, 627.0, 209118.8765]
+[7.0, 609.0, 136545.7087]
+[8.0, 434.0, 120501.272]
+product_gross_profit ranking (code, transaction_count, total):
+[2.0, 768.0, 193198.5711]
+[5.0, 591.0, 167151.206]
+[6.0, 513.0, 165941.1509]
+[1.0, 850.0, 161871.6648]
+[3.0, 584.0, 139672.1945]
+[4.0, 627.0, 116140.93650000001]
+[7.0, 609.0, 83250.2387]
+[8.0, 434.0, 69204.56199999999]
+product_units ranking (code, transaction_count, total):
+[1.0, 850.0, 3827.0]
+[2.0, 768.0, 3500.0]
+[7.0, 609.0, 2746.0]
+[4.0, 627.0, 2739.0]
+[3.0, 584.0, 2705.0]
+[5.0, 591.0, 2633.0]
+[6.0, 513.0, 2355.0]
+[8.0, 434.0, 1929.0]
+category_revenue ranking (code, transaction_count, total):
+[1.0, 2829.0, 1163328.5269]
+[2.0, 1104.0, 737367.3569]
+[3.0, 609.0, 136545.7087]
+[4.0, 434.0, 120501.272]
+category_gross_profit ranking (code, transaction_count, total):
+[1.0, 2829.0, 610883.3669]
+[2.0, 1104.0, 333092.3569]
+[3.0, 609.0, 83250.2387]
+[4.0, 434.0, 69204.56199999999]
+category_units ranking (code, transaction_count, total):
+[1.0, 2829.0, 12771.0]
+[2.0, 1104.0, 4988.0]
+[3.0, 609.0, 2746.0]
+[4.0, 434.0, 1929.0]
+The highest-volume product need not be the most profitable because unit prices, costs and discounts differ.

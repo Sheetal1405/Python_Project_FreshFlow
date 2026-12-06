@@ -1,0 +1,5 @@
+TASK I — ANOMALY REGISTER
+Flagged transaction rows: 77
+IQR and z-score flags are review signals, not proof of error.
+Estimated gross profit is populated only where all required inputs are calculable.
+Stock flags indicate records for review; transaction data alone does not prove inventory waste.

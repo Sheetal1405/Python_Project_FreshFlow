@@ -1,0 +1,18 @@
+TASK D — METRIC ENGINE
+Formulas:
+Gross sales = quantity × unit_price
+Discount amount = gross_sales × discount_rate
+Net revenue = gross_sales − discount_amount
+Cost of goods sold = quantity × unit_cost
+Gross profit = net_revenue − cost_of_goods_sold
+Gross margin % = gross_profit / net_revenue × 100
+Average selling price = net_revenue / quantity
+Total gross sales (INR): 2411396.55
+Total discount amount (INR): 253653.68550000002
+Total net revenue (INR): 2157742.8645
+Total cost of goods sold (INR): 1061312.3399999999
+Total gross profit (INR): 1096430.5245
+Overall gross margin (%): 50.813771304212786
+Average transaction value (INR): 433.6299968850483
+Weighted discount (%): 10.518953653641084
+Overall margin is calculated from total gross profit / total net revenue, not by averaging row margins.

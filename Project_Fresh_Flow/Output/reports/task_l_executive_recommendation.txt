@@ -1,0 +1,20 @@
+TASK L — EXECUTIVE RECOMMENDATION
+Evidence-led findings from the cleaned analytical view:
+['Highest net-revenue outlet', 'Outlet A', 793362.7694]
+['Highest gross-profit outlet', 'Outlet A', 404132.8794]
+['Highest-units product', 'Orange Juice', 3827.0]
+['Highest-gross-profit product', 'Mango Juice', 193198.5711]
+
+Three priority actions (to be confirmed against the actual results):
+1. Action: review the outlet with the weakest net revenue/gross profit. Owner: outlet manager. Monitor: net revenue and gross profit using the same valid-record rules. Limitation: this is a 30-day comparison. Next check: verify local operating context.
+2. Action: compare high-volume and high-gross-profit products before product decisions. Owner: product/category manager. Monitor: units sold and gross profit together. Limitation: units sold are a demand proxy, not profit contribution. Next check: review product-level prices, costs and discounts.
+3. Action: investigate flagged high-discount, high-price and stock-related transactions. Owner: sales/operations manager. Monitor: discount rate, gross margin and exception counts. Limitation: transaction data alone cannot prove stock waste. Next check: reconcile with a separately maintained operations record if available.
+
+Limitations:
+- The observation window is only 30 consecutive days.
+- Gross profit excludes operating expenses and is not net profit.
+- Correlation does not establish causation.
+- Transaction records alone cannot establish inventory waste or full stock flow.
+- Scenario results depend on stated assumptions and are not forecasts.
+
+Next check: obtain the official dataset/operational context, verify flagged records with the business owner, and repeat the analysis on a later observation window.

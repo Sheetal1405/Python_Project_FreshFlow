@@ -1,0 +1,9 @@
+TASK F — DESCRIPTIVE STATISTICS
+Statistics are calculated on finite observations.
+Standard deviation above uses the population convention (ddof=0).
+Quartiles are the 25th, 50th and 75th percentiles.
+['net_revenue', 4976, np.float64(433.6299968850483), np.float64(382.212), np.float64(285.21677284251615), np.float64(209.95274999999998), np.float64(382.212), np.float64(596.622), np.float64(1563.282)]
+['gross_profit', 4976, np.float64(220.34375492363344), np.float64(202.36974999999998), np.float64(137.4807460175487), np.float64(110.30462500000002), np.float64(202.36974999999998), np.float64(304.30775000000006), np.float64(911.5344)]
+['gross_margin_pct', 4976, np.float64(52.16619742873055), np.float64(52.46833024881993), np.float64(6.636318084512677), np.float64(47.96006543781772), np.float64(52.46833024881993), np.float64(56.785668293274924), np.float64(103.669177677618)]
+['average_selling_price', 4976, np.float64(95.8953132636656), np.float64(88.9495), np.float64(34.60490685964671), np.float64(70.558), np.float64(88.9495), np.float64(116.21249999999999), np.float64(181.04359999999997)]
+Compare mean and median: a substantial difference can indicate skew; extreme values should be investigated, not automatically deleted.

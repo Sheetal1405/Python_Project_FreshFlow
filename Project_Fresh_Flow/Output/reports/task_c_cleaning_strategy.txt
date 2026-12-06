@@ -1,0 +1,13 @@
+TASK C — CLEANING STRATEGY
+Raw rows preserved: 5000
+Rows in reproducible metric-valid analytical view: 4976
+Rows not included in metric-valid view: 24
+Valid customer ratings in raw data: 4977
+Disposition:
+- Raw input remains unchanged.
+- Invalid/missing required metric fields are excluded from the metric-valid view.
+- Missing customer ratings remain missing and are not converted to zero.
+- Suspicious-but-plausible values are flagged for review, not automatically deleted.
+- Duplicate transaction IDs are reported; records are not blindly deduplicated.
+- Missing prices/costs are not imputed.
+- Each rule count is available in task_b_quality_rule_counts.csv.

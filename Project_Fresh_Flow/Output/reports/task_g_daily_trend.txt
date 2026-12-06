@@ -1,0 +1,6 @@
+TASK G — DAILY TREND
+Daily revenue is ordered chronologically for day_index 1–30.
+Percentage change is undefined when previous-day revenue is zero.
+Mean daily percentage change over defined days: 0.967895977749548
+Review days (two standard deviations from mean percentage change): [4]
+A 30-day window supports daily trend review, not annual seasonality claims.
